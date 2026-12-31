@@ -1,0 +1,1 @@
+Download the competition data from Kaggle into this folder. It may not be redistributed, so it is not included.

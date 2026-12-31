@@ -1,0 +1,1 @@
+{'seed': 0, 'epochs': 30, 'width': 64, 'full': False, 'aug': 'shift', 'dev_train': 'none', 'ref_distill': 0.0, 'orbit': False, 'arch': 'resnet18', 'wd': 0.0005, 'ema': 0.0}

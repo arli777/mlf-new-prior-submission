@@ -1,0 +1,1 @@
+{'arch': 'resnet18', 'n': 4, 'epochs': 3, 'lr': 0.001, 'wd': 0.0005, 'opt': 'adamw', 'dropout': 0.3, 'width': 64, 'seed': 104, 'mixup': 0.0, 'init': '', 'layer_decay': 0.75, 'dev': 'all', 'dev_ref': 0.0, 'ref_sharp': 3.0, 'dev_cat': True, 'use_holdout': True, 'train_fold': None, 'teacher': '', 'teacher_weight': 0.7}
